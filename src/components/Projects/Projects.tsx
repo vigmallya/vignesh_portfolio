@@ -72,7 +72,7 @@ export function Projects({ t }: Props) {
         <div className="projects-foot">
           <a
             className="gh-btn"
-            href="https://github.com/vignesh"
+            href="https://github.com/vigmallya"
             target="_blank"
             rel="noopener noreferrer"
           >
