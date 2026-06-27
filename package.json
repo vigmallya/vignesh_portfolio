@@ -10,15 +10,21 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.17.14",
+    "@react-three/postprocessing": "^2.19.1",
+    "@react-three/rapier": "^1.5.0",
     "gsap": "^3.12.5",
+    "postprocessing": "^6.39.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "three": "^0.167.0"
+    "three": "^0.184.0",
+    "three-mesh-bvh": "^0.8.0"
   },
   "devDependencies": {
     "@types/node": "^26.0.1",
-    "@types/react": "^18.3.1",
-    "@types/react-dom": "^18.3.1",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
     "@types/three": "^0.167.0",
     "@vitejs/plugin-react": "^4.3.1",
     "typescript": "^5.5.3",

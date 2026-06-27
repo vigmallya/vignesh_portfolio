@@ -6,7 +6,7 @@ import { Nav }        from '@/components/Nav/Nav'
 import { Hero }       from '@/components/Hero/Hero'
 import { About }      from '@/components/About/About'
 import { Skills }     from '@/components/Skills/Skills'
-import { Techstack }  from '@/components/Techstack/Techstack'
+import TechStack      from '@/components/Techstack/Techstack'
 import { Projects }   from '@/components/Projects/Projects'
 import { Experience } from '@/components/Experience/Experience'
 import { Blog }       from '@/components/Blog/Blog'
@@ -63,7 +63,7 @@ export function App() {
           <Hero       t={t} />
           <About      t={t} />
           <Skills     t={t} />
-          <Techstack  t={t} />
+          <TechStack  t={t} />
           <Projects   t={t} />
           <Experience t={t} />
           <Blog       t={t} />
