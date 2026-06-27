@@ -153,16 +153,16 @@ export const de: Translations = {
     ],
     notifyPrefix:    'In der Zwischenzeit findest du mich auf',
     notifyLinkLabel: 'LinkedIn',
-    notifyUrl:       'https://linkedin.com/in/vignesh', // ← update to your real URL
+    notifyUrl:       'https://www.linkedin.com/in/v-mallya/', // ← update to your real URL
     notifySuffix:    '.',
   }
   },
   contact: {
     tag: '07 — Kontakt', title: 'Lass uns etwas\nbauen.', subtitle: 'Offen für Festanstellung, Freelance und gute Gespräche.',
-    emailLabel: 'E-Mail', email: 'vignesh@example.com', socialLabel: 'Sozial', cta: 'Nachricht senden',
+    emailLabel: 'E-Mail', email: 'vignesh.mallya315@gmail.com', socialLabel: 'Sozial', cta: 'Nachricht senden',
     socials: [
-      { label: 'GitHub',   handle: '@vignesh',    icon: 'github',   url: 'https://github.com/vignesh' },
-      { label: 'LinkedIn', handle: 'in/vignesh',  icon: 'linkedin', url: 'https://linkedin.com/in/vignesh' },
+      { label: 'GitHub',   handle: '@vigmallya',    icon: 'github',   url: 'https://github.com/vigmallya' },
+      { label: 'LinkedIn', handle: 'in/v-mallya',  icon: 'linkedin', url: 'https://www.linkedin.com/in/v-mallya/' },
       { label: 'Twitter',  handle: '@vignesh',    icon: 'twitter',  url: 'https://twitter.com/vignesh' },
     ],
   },
@@ -235,16 +235,16 @@ export const en: Translations = {
       ],
       notifyPrefix:    'Check back soon — or find me on',
       notifyLinkLabel: 'LinkedIn',
-      notifyUrl:       'https://linkedin.com/in/vignesh', // ← update to your real URL
+      notifyUrl:       'https://www.linkedin.com/in/v-mallya/', // ← update to your real URL
       notifySuffix:    'in the meantime.',
     }
   },
   contact: {
     tag: '07 — Contact', title: "Let's build\nsomething.", subtitle: 'Open to full-time, freelance and good conversations.',
-    emailLabel: 'Email', email: 'vignesh@example.com', socialLabel: 'Social', cta: 'Send a message',
+    emailLabel: 'Email', email: 'vignesh.mallya315@gmail.com', socialLabel: 'Social', cta: 'Send a message',
     socials: [
-      { label: 'GitHub',   handle: '@vignesh',   icon: 'github',   url: 'https://github.com/vignesh' },
-      { label: 'LinkedIn', handle: 'in/vignesh', icon: 'linkedin', url: 'https://linkedin.com/in/vignesh' },
+      { label: 'GitHub',   handle: '@vigmallya',   icon: 'github',   url: 'https://github.com/vigmallya' },
+      { label: 'LinkedIn', handle: 'in/v-mallya', icon: 'linkedin', url: 'https://www.linkedin.com/in/v-mallya/' },
       { label: 'Twitter',  handle: '@vignesh',   icon: 'twitter',  url: 'https://twitter.com/vignesh' },
     ],
   },
