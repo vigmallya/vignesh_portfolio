@@ -107,6 +107,7 @@ export interface BlogT {
   readMore: string
   readTime: string
   items: BlogPost[]
+  soon:  BlogSoon 
 }
 
 export interface Social {
@@ -135,6 +136,17 @@ export interface FooterT {
 export interface A11yT {
   theme: string
   lang: string
+}
+
+export interface BlogSoon {
+  eyebrow: string
+  heading: string
+  body: string
+  chips: { icon: string; label: string }[]
+  notifyPrefix: string
+  notifyLinkLabel: string
+  notifyUrl: string
+  notifySuffix: string
 }
 
 export interface Translations {

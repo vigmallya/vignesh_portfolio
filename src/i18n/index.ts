@@ -142,6 +142,20 @@ export const de: Translations = {
       { title: 'Von der Forschung zur Produktion',        date: 'März 2026',   min: 6, excerpt: 'Die Lücke zwischen Notebook und Live-System — und wie man sie schließt.' },
       { title: 'Bleib menschlich beim Bauen',             date: 'Januar 2026', min: 4, excerpt: 'Eine Notiz darüber, warum Empathie das beste Engineering-Werkzeug ist.' },
     ],
+    soon : {
+    eyebrow: 'Demnächst verfügbar',
+    heading: 'Hier schreibe ich auf, was ich lerne',
+    body:    'Ich baue diesen Bereich auf, um Einblicke zu teilen — technische Tiefgänge, schnelle Tipps aus Nebenprojekten und Notizen aus allem, was ich lese. Kein Füllmaterial, nur das, was ich gerne früher gefunden hätte.',
+    chips: [
+      { icon: '⚙️', label: 'Technische Tiefgänge'  },
+      { icon: '🔍', label: 'Dinge, die ich herausgefunden habe' },
+      { icon: '📖', label: 'Notizen & Erkenntnisse' },
+    ],
+    notifyPrefix:    'In der Zwischenzeit findest du mich auf',
+    notifyLinkLabel: 'LinkedIn',
+    notifyUrl:       'https://linkedin.com/in/vignesh', // ← update to your real URL
+    notifySuffix:    '.',
+  }
   },
   contact: {
     tag: '07 — Kontakt', title: 'Lass uns etwas\nbauen.', subtitle: 'Offen für Festanstellung, Freelance und gute Gespräche.',
@@ -210,6 +224,20 @@ export const en: Translations = {
       { title: 'From research to production',    date: 'Mar 2026', min: 6, excerpt: 'The gap between notebook and live system — and how to close it.' },
       { title: 'Stay human while you build',     date: 'Jan 2026', min: 4, excerpt: 'A note on why empathy is the best engineering tool.' },
     ],
+    soon : {
+      eyebrow: 'Coming soon',
+      heading: 'Where I write about what I learn',
+      body:    "I'm building this space to share write-ups on things I find interesting — technical deep-dives, quick tips from side projects, and notes from things I've read. No fluff, just the stuff I wish I'd found earlier.",
+      chips: [
+        { icon: '⚙️', label: 'Dev deep-dives'        },
+        { icon: '🔍', label: 'Things I figured out'  },
+        { icon: '📖', label: 'Notes & learnings'     },
+      ],
+      notifyPrefix:    'Check back soon — or find me on',
+      notifyLinkLabel: 'LinkedIn',
+      notifyUrl:       'https://linkedin.com/in/vignesh', // ← update to your real URL
+      notifySuffix:    'in the meantime.',
+    }
   },
   contact: {
     tag: '07 — Contact', title: "Let's build\nsomething.", subtitle: 'Open to full-time, freelance and good conversations.',
