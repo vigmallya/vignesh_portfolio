@@ -17,6 +17,8 @@ export function Experience({ t }: Props) {
     const ctx = gsap.context(() => {
       gsap.from('.exp-row', {
         y: 36, opacity: 0, duration: 0.7, stagger: 0.14, ease: 'power3.out',
+        clearProps: 'transform',
+        onComplete: () => gsap.set('.exp-row', { clearProps: 'all' }),
         scrollTrigger: {
           trigger: '.exp-list',
           start: 'top 87%',

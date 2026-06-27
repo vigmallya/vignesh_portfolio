@@ -300,6 +300,7 @@ button { cursor: pointer; font-family: inherit; }
    ============================================================ */
 .skills { background: var(--bg-deep); }
 .skills-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 22px; align-items: stretch; }
+.skills-grid > *:last-child:nth-child(odd) { grid-column: 1 / -1; max-width: calc(50% - 11px); margin: 0 auto; width: 100%; }
 .skill-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 30px; display: flex; flex-direction: column; height: 100%; align-self: stretch; transition: border-color .25s, transform .25s, box-shadow .25s; }
 .skill-card .chips { margin-top: auto; }
 .skill-card:hover { border-color: rgba(41,121,255,.5); transform: translateY(-3px); box-shadow: 0 0 0 1px rgba(41,121,255,.22), 0 18px 44px var(--shadow), 0 0 34px rgba(41,121,255,.18); }
@@ -330,6 +331,7 @@ button { cursor: pointer; font-family: inherit; }
    PROJECTS
    ============================================================ */
 .projects-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 24px; align-items: stretch; }
+.projects-grid > *:last-child:nth-child(odd) { grid-column: 1 / -1; max-width: calc(50% - 12px); margin: 0 auto; width: 100%; }
 .project-card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 28px 30px; display: flex; flex-direction: column; height: 100%; align-self: stretch; transition: border-color .25s, transform .25s, box-shadow .25s; }
 .project-card:hover { border-color: rgba(41,121,255,.5); transform: translateY(-4px); box-shadow: 0 0 0 1px rgba(41,121,255,.25), 0 24px 60px var(--shadow), 0 0 42px rgba(41,121,255,.2); }
 .project-head { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }

@@ -43,6 +43,14 @@ const PROJECTS_DE = [
     highlights: ['15% bessere Erkennung', 'LogLoss: 0.28'],
     tags: ['XGBoost', 'GBM', 'Random Forest', 'Feature Engineering'],
   },
+  {
+    icon: 'vignesh',
+    name: 'vignesh Trend',
+    github: 'https://github.com/vignesh/churn-prediction',
+    desc: 'Unüberwachtes Lernmodell für 4 Mio. unbeschriftete Finanzdatensätze. EDA und Feature-Engineering für 15+ domänenspezifische Features. XGBoost, GBM und Random Forest.',
+    highlights: ['15% bessere Erkennung', 'LogLoss: 0.28'],
+    tags: ['Mallya', 'GBM', 'Random', 'Features'],
+  },
 ]
 
 const PROJECTS_EN = [
@@ -69,6 +77,14 @@ const PROJECTS_EN = [
     desc: 'Unsupervised learning model for 4M records of unlabeled financial data. EDA and feature engineering to create 15+ domain-specific features. Trained XGBoost, GBM and Random Forest models.',
     highlights: ['15% detection improvement', 'LogLoss: 0.28'],
     tags: ['XGBoost', 'GBM', 'Random Forest', 'Feature Engineering'],
+  },
+  {
+    icon: 'vignesh',
+    name: 'vignesh Trend',
+    github: 'https://github.com/vignesh/churn-prediction',
+    desc: 'Unüberwachtes Lernmodell für 4 Mio. unbeschriftete Finanzdatensätze. EDA und Feature-Engineering für 15+ domänenspezifische Features. XGBoost, GBM und Random Forest.',
+    highlights: ['15% bessere Erkennung', 'LogLoss: 0.28'],
+    tags: ['Mallya', 'GBM', 'Random', 'Features'],
   },
 ]
 

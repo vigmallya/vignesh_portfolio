@@ -18,6 +18,8 @@ export function Projects({ t }: Props) {
     const ctx = gsap.context(() => {
       gsap.from('.project-card', {
         y: 50, opacity: 0, duration: 0.7, stagger: 0.13, ease: 'power3.out',
+        clearProps: 'transform,opacity',
+        onComplete: () => gsap.set('.project-card', { clearProps: 'all' }),
         scrollTrigger: {
           trigger: '.projects-grid',
           start: 'top 87%',

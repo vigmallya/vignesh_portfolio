@@ -17,10 +17,12 @@ export function Skills({ t }: Props) {
     gsap.set('.skill-card', { clearProps: 'all' })
     const ctx = gsap.context(() => {
       gsap.from('.skill-card', {
-        y: 44, opacity: 0, duration: 0.7, stagger: 0.1, ease: 'power3.out',
+        y: 50, opacity: 0, duration: 0.7, stagger: 0.13, ease: 'power3.out',
+        clearProps: 'transform,opacity',
+        onComplete: () => gsap.set('.skill-card', { clearProps: 'all' }),
         scrollTrigger: {
           trigger: '.skills-grid',
-          start: 'top 86%',
+          start: 'top 87%',
           toggleActions: 'play none none none',
         },
       })
