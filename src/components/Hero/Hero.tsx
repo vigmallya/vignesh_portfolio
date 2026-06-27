@@ -62,7 +62,18 @@ export function Hero({ t }: Props) {
           <div className="orb-ring" />
           <div className="orb" />
           <div className="hero-photo">
-            <span className="hero-photo-ph">{h.photo}</span>
+            <img
+              src="/images/Vignesh_Mallya_Profile_Picture.webp"
+              alt="Vignesh Mallya"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',       // fills the circle without squishing
+                objectPosition: 'center center', // keeps face visible — adjust if needed
+                display: 'block',
+                transform: 'scale(1.2) scaleX(1.35)',        // ← zooms in 30% — increase to taste
+              }}
+            />
           </div>
         </div>
       </div>
