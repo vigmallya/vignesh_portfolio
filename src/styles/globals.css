@@ -434,7 +434,7 @@ button { cursor: pointer; font-family: inherit; }
   /* Skills / Projects */
   .skills-grid { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
-  .projects-foot { margin-top: 48px; }
+  .projects-foot { margin-top: 76px;}
 
   /* Techstack */
   .ballpit { height: 380px; }
@@ -447,7 +447,7 @@ button { cursor: pointer; font-family: inherit; }
   .blog-item { gap: 20px; padding: 24px 4px; }
 
   /* Contact */
-  .contact-grid { grid-template-columns: 1fr; gap: 44px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 70px; }
   .contact-sub { max-width: 100%; }
   .cb-value { font-size: 20px; word-break: break-word; }
 }
@@ -503,7 +503,7 @@ button { cursor: pointer; font-family: inherit; }
   .project-card { padding: 22px; }
   .project-head h3 { font-size: 18px; }
   .project-desc { font-size: 14px; }
-  .projects-foot { margin-top: 36px; }
+  .projects-foot { margin-top: 76px; }
 
   /* Experience */
   .exp-row { padding: 18px 16px; border-radius: 12px; }
@@ -519,7 +519,7 @@ button { cursor: pointer; font-family: inherit; }
   .blog-excerpt { font-size: 14px; }
 
   /* Contact */
-  .contact-grid { gap: 32px; }
+  .contact-grid { gap: 70px; }
   .contact-title { font-size: clamp(30px, 9vw, 48px); line-height: 1.05; }
   .contact-sub { font-size: 15px; margin-bottom: 24px; }
   .btn-primary.big { width: 100%; justify-content: center; text-align: center; padding: 16px 24px; font-size: 16px; }
