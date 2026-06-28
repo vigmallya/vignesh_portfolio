@@ -106,11 +106,22 @@ export const de: Translations = {
     tag: '02 — Fähigkeiten',
     title: 'Werkzeuge & Technologien',
     groups: [
-      { name: 'Machine Learning', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face', 'LangChain'] },
-      { name: 'Sprachen',         items: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'Go']                    },
-      { name: 'Fullstack',        items: ['React', 'Node.js', 'FastAPI', 'Next.js', 'PostgreSQL']               },
-      { name: 'MLOps & Cloud',    items: ['Docker', 'Kubernetes', 'AWS', 'MLflow', 'Power BI']                  },
-    ],
+  {
+    name: 'AI / ML & LLMs',
+    items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face', 'LangChain', 'LangGraph', 'RAG', 'LoRA', 'vLLM', 'SPARQL']
+  },
+  {
+    name: 'Sprachen & Frameworks',
+    items: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'Java', 'R', 'React', 'Node.js', 'FastAPI', 'Next.js', 'Flask']
+  },
+  {
+    name: 'Daten & Datenbanken',
+    items: ['PostgreSQL', 'MongoDB', 'DynamoDB', 'GraphDB', 'ChromaDB', 'FAISS', 'Power BI', 'Pandas', 'openpyxl', 'Wikidata']
+  },
+  {
+    name: 'Cloud, DevOps & MLOps',
+    items: ['AWS', 'Docker', 'Kubernetes', 'MLflow', 'Jenkins', 'GitHub Actions', 'Airflow']
+  },],
   },
   techstack: {
     tag: '03 — Tech-Stack',
@@ -239,11 +250,22 @@ export const en: Translations = {
     tag: '02 — Skills',
     title: 'Tools & technologies',
     groups: [
-      { name: 'Machine Learning', items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face', 'LangChain'] },
-      { name: 'Languages',        items: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'Go']                    },
-      { name: 'Fullstack',        items: ['React', 'Node.js', 'FastAPI', 'Next.js', 'PostgreSQL']               },
-      { name: 'MLOps & Cloud',    items: ['Docker', 'Kubernetes', 'AWS', 'MLflow', 'Power BI']                  },
-    ],
+  {
+    name: 'AI / ML & LLMs',
+    items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'Hugging Face', 'LangChain', 'LangGraph', 'RAG', 'LoRA', 'vLLM', 'SPARQL']  },
+  {
+    name: 'Languages & Frameworks',
+    items: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'Java', 'R', 'React', 'Node.js', 'FastAPI', 'Next.js', 'Flask']
+  },
+  {
+    name: 'Data & Databases',
+    items: ['PostgreSQL', 'MongoDB', 'DynamoDB', 'GraphDB', 'ChromaDB', 'FAISS', 'Power BI', 'Pandas', 'openpyxl', 'Wikidata']
+  },
+  {
+    name: 'Cloud, DevOps & MLOps',
+    items: ['AWS', 'Docker', 'Kubernetes', 'MLflow', 'Jenkins', 'GitHub Actions', 'Airflow']
+  },
+],
   },
   techstack: {
     tag: '03 — Tech Stack',
