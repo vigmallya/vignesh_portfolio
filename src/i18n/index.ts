@@ -127,6 +127,7 @@ export const de: Translations = {
     tag: '03 — Tech-Stack',
     title: 'Mein Tech-Stack',
     subtitle: 'Wirf die Logos herum — Physik inklusive. Ziehen zum Spielen.',
+    hint: 'Ziehen zum Spielen', 
     items: TECH_ITEMS,
   },
   projects: {
@@ -271,6 +272,7 @@ export const en: Translations = {
     tag: '03 — Tech Stack',
     title: 'My Tech Stack',
     subtitle: 'Toss the logos around — physics included. Drag to play.',
+    hint: 'drag to interact',   // ← add
     items: TECH_ITEMS,
   },
   projects: {

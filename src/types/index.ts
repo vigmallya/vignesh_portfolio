@@ -60,6 +60,7 @@ export interface TechstackT {
   tag: string
   title: string
   subtitle: string
+  hint: string
   items: TechItem[]
 }
 

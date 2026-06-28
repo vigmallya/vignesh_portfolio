@@ -12,6 +12,7 @@ import {
 import { Line2 } from "three/examples/jsm/lines/Line2.js";
 import { LineGeometry } from "three/examples/jsm/lines/LineGeometry.js";
 import { LineMaterial } from "three/examples/jsm/lines/LineMaterial.js";
+import { SectionTag } from '@/components/shared/SectionTag'
 
 type TechStackProps = {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -29,6 +30,9 @@ const imageUrls = [
   "/images/mysql.webp",
   "/images/typescript.webp",
   "/images/javascript.webp",
+  "/images/langchain.webp",
+  "/images/chromadb.webp",
+
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 const sphereGeometry = new THREE.SphereGeometry(1, 28, 28);
@@ -248,6 +252,8 @@ function Scene({ materials, isActive }: { materials: THREE.MeshPhysicalMaterial[
 // ─── TechStack ────────────────────────────────────────────────────────────────
 const TechStack = ({ t: _t }: TechStackProps) => {
   const [isActive, setIsActive] = useState(false);
+  const ts = _t.techstack
+
 
   useEffect(() => {
     const handleScroll = () => {
@@ -283,9 +289,9 @@ const TechStack = ({ t: _t }: TechStackProps) => {
     <section className="section" id="techstack">
       <div className="container">
         <div className="sec-head">
-          <p className="sec-tag">// tools of the trade</p>
-          <h2 className="sec-title">Tech Stack</h2>
-          <p className="sec-sub">Drag to scatter — threads connect technologies that work together.</p>
+          <p className="sec-tag">{ts.tag}</p>
+          <h2 className="sec-title">{ts.title}</h2>
+          <p className="sec-sub">{ts.subtitle}</p>
         </div>
         <div className="ballpit">
           <Canvas shadows gl={{ alpha: true, stencil: false, depth: false, antialias: false }}
@@ -304,7 +310,7 @@ const TechStack = ({ t: _t }: TechStackProps) => {
               <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
             </EffectComposer>
           </Canvas>
-          <span className="ballpit-hint">drag to interact</span>
+          <span className="ballpit-hint">{ts.hint}</span>
         </div>
       </div>
     </section>
