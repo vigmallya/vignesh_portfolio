@@ -28,6 +28,14 @@ const PROJECTS_DE = [
     tags: ['LLMs', 'LoRA Fine-Tuning', 'SPARQL', 'Wikidata', 'vLLM', 'GraphDB'],
   },
   {
+    icon: 'langgraph',
+    name: 'Multi-Agent-Orchestrierung — Recherche-Assistent',
+    github: 'https://github.com/vigmallya/multi_agent_orchestration_langgraph',
+    desc: 'Ein mit LangGraph entwickelter Multi-Agenten-Recherche-Assistent. Ein LLM-basierter Router leitet jede Anfrage dynamisch entweder an eine RAG-Pipeline — FAISS-Vektorsuche über eine technische Wissensdatenbank, gefolgt von einem Summarizer- und Writer-Agenten — oder an einen einfachen Chitchat-Agenten für lockere Anfragen weiter.',
+    highlights: ['4 spezialisierte Agenten (Router, Research, Summarizer, Writer)', 'FAISS-gestützte RAG-Retrieval', 'LLM-basiertes dynamisches Query-Routing'],
+    tags: ['LangGraph', 'Multi-Agent-Systeme', 'RAG', 'FAISS', 'LLM-Routing', 'Python'],
+  },
+  {
     icon: 'robot',
     name: 'MaoArm — Computer Vision & Roboterarm-Steuerung',
     github: 'https://github.com/vigmallya/',
@@ -93,6 +101,14 @@ const PROJECTS_EN = [
     desc: 'Benchmarked 4 open-source LLMs (Qwen2.5-7B, Llama-3.1-8B, Mistral-7B, Gemma-2-9B) across 12 prompting strategies and 500 questions, translating natural language into SPARQL 1.2 (RDF-star) queries over a 17.8M-triple Wikidata knowledge graph. Applied LoRA fine-tuning (Hugging Face PEFT/Unsloth), served via vLLM.',
     highlights: ['57% exact-match accuracy', '17.8M-triple knowledge graph', '4 LLMs benchmarked'],
     tags: ['LLMs', 'LoRA Fine-tuning', 'SPARQL', 'Wikidata', 'vLLM', 'GraphDB'],
+  },
+  {
+    icon: 'langgraph',
+    name: 'Multi Agent Orchestration — Research Assistant',
+    github: 'https://github.com/vigmallya/multi_agent_orchestration_langgraph',
+    desc: 'A multi-agent research assistant built with LangGraph. An LLM-based router dynamically directs each query to either a RAG pipeline — FAISS vector search over a technical knowledge base, followed by a summarizer and writer agent — or a lightweight chitchat agent for casual queries.',
+    highlights: ['4 specialized agents (router, research, summarizer, writer)', 'FAISS-backed RAG retrieval', 'LLM-based dynamic query routing'],
+    tags: ['LangGraph', 'Multi-Agent Systems', 'RAG', 'FAISS', 'LLM Routing', 'Python'],
   },
   {
     icon: 'robot',
