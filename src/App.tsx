@@ -13,6 +13,7 @@ import { Blog }       from '@/components/Blog/Blog'
 import { Contact }    from '@/components/Contact/Contact'
 import { Footer }     from '@/components/Footer/Footer'
 import { AIQuiz }     from '@/components/AIQuiz/AIQuiz'
+import { Analytics } from "@vercel/analytics/next"
 
 export function App() {
   const [loaded, setLoaded]   = useState(false)
@@ -73,6 +74,7 @@ export function App() {
         <Footer t={t} />
       </div>
       {loaded && <AIQuiz lang={lang} />}
+      <Analytics />
     </>
   )
 }
