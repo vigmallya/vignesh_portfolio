@@ -12,6 +12,7 @@ import { Experience } from '@/components/Experience/Experience'
 import { Blog }       from '@/components/Blog/Blog'
 import { Contact }    from '@/components/Contact/Contact'
 import { Footer }     from '@/components/Footer/Footer'
+import { AIQuiz }     from '@/components/AIQuiz/AIQuiz'
 
 export function App() {
   const [loaded, setLoaded]   = useState(false)
@@ -71,6 +72,7 @@ export function App() {
         </main>
         <Footer t={t} />
       </div>
+      {loaded && <AIQuiz lang={lang} />}
     </>
   )
 }
