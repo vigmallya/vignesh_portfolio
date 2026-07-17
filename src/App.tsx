@@ -13,7 +13,7 @@ import { Blog }       from '@/components/Blog/Blog'
 import { Contact }    from '@/components/Contact/Contact'
 import { Footer }     from '@/components/Footer/Footer'
 import { AIQuiz }     from '@/components/AIQuiz/AIQuiz'
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react"
 
 export function App() {
   const [loaded, setLoaded]   = useState(false)
